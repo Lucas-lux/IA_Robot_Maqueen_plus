@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 # STRATEGIE PRO (GAUCHE) - attaque le but GAUCHE, defend le but DROIT.
 #
 # Identique a strategie_pro.py mais les buts sont INVERSES :

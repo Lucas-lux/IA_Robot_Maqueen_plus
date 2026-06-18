@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 # STRATEGIE PRO - vol + decoince + degage-coin + anti-autobut + plus rapide.
 #
 # Base sur strategie_coin.py. Ameliorations :

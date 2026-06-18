@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 # Robot receveur : affiche la position de la balle sur la matrice 5x5.
 #
 # pip install uflash

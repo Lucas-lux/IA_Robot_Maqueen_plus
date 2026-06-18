@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 import math
 import time
 

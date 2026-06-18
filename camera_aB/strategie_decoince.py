@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 # STRATEGIE + VOL + DECOINCAGE (marche arriere si bloque).
 #
 # Base sur strategie_vol.py. Ajout :

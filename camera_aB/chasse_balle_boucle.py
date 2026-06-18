@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 # CHASSE LA BALLE EN BOUCLE (reprend test_unique, mais en continu)
 #
 # A l'infini, tant qu'il voit la balle :

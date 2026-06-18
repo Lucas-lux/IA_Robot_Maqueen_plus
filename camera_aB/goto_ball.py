@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 # Voiture : reçoit R,x,y,angle et T,x,y via radio (hub GROUP=42)
 # uflash microbit/goto_ball.py
 from microbit import *

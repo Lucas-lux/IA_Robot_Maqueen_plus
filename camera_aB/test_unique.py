@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 # TEST UNIQUE (one-shot) - cap = angle du marqueur + decalage fixe
 #
 #   1) on lit UNE FOIS la position voiture + balle + angle marqueur ;

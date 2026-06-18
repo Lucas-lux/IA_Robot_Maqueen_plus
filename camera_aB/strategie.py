@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 # STRATEGIE DE MATCH - marquer un max de buts en tenant compte de l'adversaire.
 #
 # Robots : NOUS = id 4 ; ADVERSAIRE = id 8.  But attaque = DROIT, but defendu = GAUCHE.

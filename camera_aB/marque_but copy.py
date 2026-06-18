@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 # MARQUER DANS LE BUT (droit) - se placer derriere la balle puis tirer.
 #
 # Idee :

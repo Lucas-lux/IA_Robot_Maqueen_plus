@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 # STRATEGIE + VOL DE BALLE - marquer, et ARRACHER la balle a l'adversaire.
 #
 # Robots : NOUS = id 4 ; ADVERSAIRE = id 8.  But attaque = DROIT, but defendu = GAUCHE.

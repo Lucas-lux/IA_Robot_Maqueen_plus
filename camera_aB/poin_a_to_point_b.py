@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 from microbit import *
 from math import cos, pi, sqrt, atan2,sin
 

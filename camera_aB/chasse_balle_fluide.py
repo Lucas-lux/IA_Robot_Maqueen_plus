@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 # CHASSE FLUIDE : avance ET tourne EN MEME TEMPS (controle unicycle continu)
 #
 # Boucle rapide, sans s'arreter pour tourner :

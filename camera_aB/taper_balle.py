@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 # Voiture : recoit R,x,y,angle (sa pose) et T,x,y (la balle) via radio (hub GROUP=42)
 # Elle FONCE vers la balle, la TAPE, puis RECOMMENCE en boucle tant qu'elle voit la balle.
 # Base sur goto_ball.py (controle prouve) + etat de frappe + relance auto.

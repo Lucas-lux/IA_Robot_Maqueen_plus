@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 # STRATEGIE + VOL + DECOINCE + DEGAGE-COIN  (version GAUCHE).
 #
 # Identique a strategie_coin.py mais les buts sont INVERSES :

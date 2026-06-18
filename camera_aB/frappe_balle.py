@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 from microbit import *
 import radio
 import math

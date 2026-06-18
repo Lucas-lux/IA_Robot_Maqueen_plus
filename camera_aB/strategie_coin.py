@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 # STRATEGIE + VOL + DECOINCE + DEGAGE-COIN.
 #
 # Base sur strategie_decoince.py (sans evitement). Ajout :

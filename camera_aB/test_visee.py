@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 # AUTO-CALIBRATION DE LA ROTATION
 #
 # Le robot commande un virage CONNU en odometrie (+90 deg puis -90 deg) et

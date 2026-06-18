@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 # Carte hub : relaie toutes les commandes série vers la radio.
 #
 # pip install uflash

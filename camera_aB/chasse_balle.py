@@ -1,3 +1,4 @@
+# groupe 1 Lucas et Hugo
 # Chasse la balle en SEQUENTIEL (technique A_to_B : tourner puis avancer).
 #
 # Principe demande :
