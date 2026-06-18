@@ -15,7 +15,7 @@ DICT_NAME = st.sidebar.selectbox(
     "Dictionnaire",
     ["DICT_4X4_50", "DICT_5X5_50", "DICT_6X6_250"],
 )
-ROBOT_ARUCO_ID = st.sidebar.number_input("ID ArUco voiture", value=4, step=1)
+ROBOT_ARUCO_ID = st.sidebar.number_input("ID ArUco voiture", value=8, step=1)
 FIELD_W = st.sidebar.number_input("Largeur terrain (m)", value=1.0, format="%.2f")
 FIELD_H = st.sidebar.number_input("Hauteur terrain (m)", value=0.75, format="%.2f")
 AUTO_NAVIGATE = st.sidebar.checkbox("Envoyer navigation vers la balle", value=True)
@@ -193,9 +193,10 @@ def video_loop():
             f"- Angle vers balle : {angle_vers_balle:.1f}°\n"
             f"- Écart d'angle : {ecart_angle:.1f}°"
         )
-        if microbit and time.time() - st.session_state.get("last_nav", 0) >= 0.3:
-            serial_lines.append(f"R,{rcx_m:.3f},{rcy_m:.3f},{rangle:.1f}")
-            serial_lines.append(f"T,{bx_m:.3f},{by_m:.3f}")
+        if microbit and time.time() - st.session_state.get("last_nav", 0) >= 0.12:
+            # commande DIRECTE : tout est calcule ici (PC) a partir de la camera.
+            # C,<ecart d'angle en deg>,<distance a la balle en m>
+            serial_lines.append(f"C,{ecart_angle:.1f},{dist_m:.3f}")
             st.session_state.last_nav = time.time()
 
     if microbit:

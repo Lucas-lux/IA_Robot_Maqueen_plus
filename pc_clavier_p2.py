@@ -65,7 +65,7 @@ def main():
 
     ser = serial.Serial(port, BAUD, timeout=0)
     print("J2 connecte sur", port)
-    print("Fleches = piloter (maintien) | ESPACE = accelerer | Q = quitter")
+    print("Fleches = piloter (maintien) | ESPACE = accelerer | ESC = quitter")
 
     def pressed(*noms):
         for n in noms:
@@ -76,19 +76,38 @@ def main():
                 pass
         return False
 
+    # touches d'action -> code special envoye UNE fois (sur l'appui).
+    # Le robot reconnait ces codes et joue une choregraphie pre-programmee.
+    ACTIONS = [
+        ("a", 1000, "SPIN 360"),
+        ("z", 1001, "COUP DE TETE"),
+        ("e", 1002, "RECUL SEC"),
+        ("r", 1003, "DOUBLE AVANCE"),
+        ("w", 1004, "BOUGE LES FESSES"),
+        ("x", 1005, "EMOTE X"),
+        ("c", 1006, "EMOTE C"),
+        ("p", 1007, "PRESSING"),
+        ("t", 1008, "DEFENSE"),
+        ("k", 1009, "KLAXON"),
+        ("q", 1010, "COUP GAUCHE"),
+        ("s", 1011, "COUP DROITE"),
+        ("m", 1012, "MARIO"),
+    ]
+    act_prev = {}
+
     prev = None
-    a_prev = False
     try:
         while True:
-            if pressed("q"):
+            if pressed("esc"):           # ESC = quitter (Q sert au coup gauche)
                 break
 
-            # touche A = 360 sur place pleine vitesse (envoye UNE fois)
-            a_now = pressed("a")
-            if a_now and not a_prev:
-                ser.write(b"1000,0\n")        # 1000 = code special "SPIN"
-                print("  -> SPIN 360")
-            a_prev = a_now
+            # detection sur FRONT d'appui : on envoie le code une seule fois
+            for k, code, nom in ACTIONS:
+                now_k = pressed(k)
+                if now_k and not act_prev.get(k, False):
+                    ser.write((str(code) + ",0\n").encode())
+                    print("  ->", nom)
+                act_prev[k] = now_k
 
             haut = pressed("up", "haut")
             bas = pressed("down", "bas")
